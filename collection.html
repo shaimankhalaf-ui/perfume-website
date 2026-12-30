@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>العطور | Perfume Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Perfume Store</h1>
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="collection.html">العطور</a>
+    <a href="product.html">تفاصيل المنتج</a>
+    <a href="contact.html">تواصل معنا</a>
+	<a href="cart.html">السلة</a>
+  </nav>
+</header>
+
+<main>
+  <section class="collection">
+    <h2>تشكيلة العطور</h2>
+    <p>اختاري عطرك المفضل من تشكيلتنا الفاخرة</p>
+
+    <div class="products">
+
+      <article class="card">
+        <img src="perfume1.jpg" alt="عطر العود الملكي">
+        <h3>العود الملكي</h3>
+        <p>عطر فاخر برائحة العود والعنبر</p>
+        <div class="price">250 ₪</div>
+        <button onclick="addToCart('العود الملكي')">أضيفي للسلة</button>
+      </article>
+
+      <article class="card">
+        <img src="perfume2.jpg" alt="عطر الورد الفرنسي">
+        <h3>الورد الفرنسي</h3>
+        <p>عطر ناعم برائحة الورد والياسمين</p>
+        <div class="price">180 ₪</div>
+        <button onclick="addToCart('الورد الفرنسي')">أضيفي للسلة</button>
+      </article>
+
+      <article class="card">
+        <img src="perfume3.jpg" alt="عطر المسك الأبيض">
+        <h3>المسك الأبيض</h3>
+        <p>عطر نظيف ومنعش للاستخدام اليومي</p>
+        <div class="price">150 ₪</div>
+        <button onclick="addToCart('المسك الأبيض')">أضيفي للسلة</button>
+      </article>
+
+      <article class="card">
+        <img src="perfume4.jpg" alt="عطر الفانيليا الذهبية">
+        <h3>الفانيليا الذهبية</h3>
+        <p>عطر دافئ برائحة الفانيليا الحلوة</p>
+        <div class="price">200 ₪</div>
+        <button onclick="addToCart('الفانيليا الذهبية')">أضيفي للسلة</button>
+      </article>
+
+      <article class="card">
+        <img src="perfume5.jpg" alt="عطر العنبر الأسود">
+        <h3>العنبر الأسود</h3>
+        <p>عطر قوي وثابت للمناسبات والسهرات</p>
+        <div class="price">280 ₪</div>
+        <button onclick="addToCart('العنبر الأسود')">أضيفي للسلة</button>
+      </article>
+
+      <article class="card">
+        <img src="perfume6.jpg" alt="عطر الياسمين الملكي">
+        <h3>الياسمين الملكي</h3>
+        <p>عطر أنثوي راقٍ برائحة الياسمين</p>
+        <div class="price">190 ₪</div>
+        <button onclick="addToCart('الياسمين الملكي')">أضيفي للسلة</button>
+      </article>
+
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>جميع الحقوق محفوظة © Perfume Store</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تواصل معنا | Perfume Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Perfume Store</h1>
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="collection.html">العطور</a>
+    <a href="product.html">تفاصيل المنتج</a>
+    <a href="contact.html">تواصل معنا</a>
+  </nav>
+</header>
+
+<main>
+  <section class="contact">
+    <h2>تواصل معنا</h2>
+    <p>يسعدنا سماع رأيك، أرسلي لنا رسالتك وسنرد عليك قريباً</p>
+
+    <form onsubmit="return validateForm()">
+      <input type="text" id="name" placeholder="الاسم" required>
+      <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+      <textarea id="message" placeholder="اكتبي رسالتك هنا" rows="5" required></textarea>
+      <button class="btn" type="submit">إرسال</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>جميع الحقوق محفوظة © Perfume Store</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
